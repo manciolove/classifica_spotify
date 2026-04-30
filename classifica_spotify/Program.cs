@@ -54,6 +54,18 @@
             {
                 Console.WriteLine(s);
             }
+            foreach (string s in arti)
+            {
+                int n = 0;
+                foreach(string s2 in classi)
+                {
+                    if (s2.Contains(s))
+                    {
+                        n++;
+                    }
+                }
+                Console.WriteLine(s + "=" + n);
+            }
         }
 
         static void Main(string[] args)
